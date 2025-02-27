@@ -85,23 +85,7 @@ The following software tools and frameworks will be used for development and tes
 
 ---
 
-## **4. Testing & Debugging Tools**
-- **Multimeter**  
-  - For measuring voltage and current  
-  - Helps debug power-related issues  
-
-- **Logic Analyzer (Optional)**  
-  - Debugs communication between ESP32 and sensors/actuators  
-
-- **Serial Monitor (Arduino IDE/PlatformIO)**  
-  - Monitors real-time debug messages from ESP32  
-
-- **Wireshark (Optional, for Network Debugging)**  
-  - Monitors Wi-Fi communication if needed  
-
----
-
-## **5. Additional Components**
+## **4. Additional Components**
 - **Breadboard & Jumper Wires**  
   - For prototyping and testing connections  
 

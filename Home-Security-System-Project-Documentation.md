@@ -50,10 +50,6 @@ The system includes:
 - Secure Lock & Unlock Control
 - Alarm Triggering Mechanism
 - Status Display on Screen
-### 4.2 Security Measures
-- Password Protection with Limited Trials
-- Secure Access Control via Strike Lock and Servo Motor
-- Unauthorized Movement Detection & Alarm Activation
 ## 5. Testing & Validation
 ### 5.1 Security Testing
 
@@ -62,16 +58,3 @@ The system includes:
 ### 5.2 Functional Testing
 - Motion & Accelerometer Sensor Accuracy
 - Lock & Unlock Mechanism Validation
-### 5.3 Performance Testing
-- Response Time Measurement
-- Power Consumption Analysis
-## 6. Deployment & Maintenance
-### 6.1 Installation Guide
-- Hardware Assembly & Wiring
-- Firmware Flashing & Configuration
-### 6.2 Maintenance Procedures
-- Regular Firmware Updates
-- System Security Patches
-### 6.3 Troubleshooting
-- Common Sensor & Actuator Issues
-- Reset & Reconfiguration Procedures

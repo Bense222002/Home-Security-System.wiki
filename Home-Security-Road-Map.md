@@ -41,30 +41,5 @@ This document provides a structured roadmap for the design, development, testing
 - Optimize firmware for performance and power efficiency.
 - Conduct preliminary debugging and refinement.
 
-### **2.5 Phase 5: Testing & Debugging (May 1 - May 10)**
-- Perform security testing, including:
-  - Password brute force prevention.
-  - Unauthorized access handling.
-- Conduct functional validation:
-  - Sensor accuracy testing.
-  - Lock and alarm mechanism verification.
-- Analyze system performance:
-  - Response time measurement.
-  - Power consumption evaluation.
-
-### **2.6 Phase 6: Deployment & Final Documentation (May 11 - May 20)**
-- Finalize hardware assembly and system integration.
-- Document the firmware flashing process and installation guide.
-- Prepare troubleshooting procedures for common hardware and software issues.
-- Ensure system meets design and security requirements.
-
-### **2.7 Phase 7: Final Review & Submission (May 21 - May 31)**
-- Conduct a comprehensive project review and finalize all components.
-- Verify all project documentation, including:
-  - System design and implementation report.
-  - Testing and validation records.
-  - User manual and troubleshooting guide.
-- Submit the final project before the deadline.
-
 ## **3. Conclusion**
 This roadmap provides a structured approach for the timely completion of the home security system project. By following the outlined phases, the project will progress systematically through development, testing, and deployment while ensuring a high standard of security and reliability.
